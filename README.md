@@ -16,4 +16,4 @@
 نسخة التطبيق (`docs/` فيه، وتطابقها `public/privacy.html`)، فأي تعديل يُكتب هناك
 أولاً ثم يُنسخ إلى هنا كما هو.
 
-البريد: hagar.oday.alkorji@gmail.com
+البريد: support@maksabtasreef.com
